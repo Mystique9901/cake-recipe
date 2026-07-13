@@ -6,7 +6,7 @@
 }
 
 .recipeShow {
-    background-color: blue;
+  
     padding: 10px; 
     display: flex;
     flex-direction: column;
@@ -20,3 +20,53 @@
     align-self: center;
 }
 
+
+.nav {
+    background-color: rgb(23, 23, 92);
+    padding : 15px; 
+    
+}
+
+a {
+    color: wheat; 
+}
+
+.itemsBox {
+    padding: 25px; 
+}
+
+.stepCon {
+    padding: 25px; 
+}
+
+.space {
+    height: 10px;
+}
+
+
+
+@media (min-width : 768px) {
+    .recipeShow {
+        padding: 30px; 
+        
+    }
+
+    #full{
+        width: 50%;
+    }
+   
+}
+
+@media (min-width : 993px ){
+    #full{
+        width: 30%;
+    }
+
+    .itemsBox li {
+        font-size: 1.3em;
+    }
+
+    .stepCon div {
+        font-size: 1.4em;
+    }
+}

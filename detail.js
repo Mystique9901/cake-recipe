@@ -35,4 +35,9 @@ Object.entries(recipe.prepare).forEach(([key, value]) =>{
     let step = document.createElement("div"); 
     step. innerHTML = ` ${key}    : ${value}`; 
     dom.stepcon.appendChild(step); 
+
+    let space = document.createElement("div"); 
+    space.className = "space"; 
+
+    dom.stepcon.appendChild(space); 
 })
