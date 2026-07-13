@@ -11,13 +11,14 @@
     display: flex;
     flex-direction: column;
     gap: 20px; 
+    background-color: rgb(206, 170, 170);
 }
 
 #full {
     width: 80%;
     height: 200px;
-    background-color: red;
     align-self: center;
+    border : 1px solid black; 
 }
 
 
