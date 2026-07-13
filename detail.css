@@ -1,0 +1,22 @@
+*{
+    margin : 0 ; 
+    padding : 0 ; 
+    box-sizing:  border-box;
+
+}
+
+.recipeShow {
+    background-color: blue;
+    padding: 10px; 
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+}
+
+#full {
+    width: 80%;
+    height: 200px;
+    background-color: red;
+    align-self: center;
+}
+
